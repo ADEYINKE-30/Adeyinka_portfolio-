@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+  <rect width="1200" height="660" fill="#f7f8f2"/>
+  <rect width="1200" height="58" fill="#1b5e3b"/>
+  <text x="54" y="37" fill="#fff" font-family="Arial, sans-serif" font-size="18" font-weight="700">ORGANIC FOODS</text>
+  <text x="860" y="36" fill="#e6f0e7" font-family="Arial, sans-serif" font-size="13">Shop   About   Journal   Cart</text>
+  <text x="78" y="133" fill="#558064" font-family="Arial, sans-serif" font-size="13" letter-spacing="2">FARM TO TABLE</text>
+  <text x="78" y="190" fill="#193e2a" font-family="Georgia, serif" font-size="42" font-weight="700">Organic foods for</text>
+  <text x="78" y="238" fill="#193e2a" font-family="Georgia, serif" font-size="42" font-weight="700">your table.</text>
+  <text x="78" y="275" fill="#637066" font-family="Arial, sans-serif" font-size="15">Fresh produce and wholesome pantry favorites</text>
+  <text x="78" y="299" fill="#637066" font-family="Arial, sans-serif" font-size="15">for everyday meals.</text>
+  <rect x="78" y="327" width="142" height="42" rx="4" fill="#1b5e3b"/>
+  <text x="101" y="354" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="700">START SHOPPING</text>
+  <circle cx="850" cy="228" r="141" fill="#e4edcf"/>
+  <circle cx="850" cy="228" r="106" fill="#a9c77d"/>
+  <path d="M850 289c-67-40-75-100-15-139 10 34 8 67 15 139Z" fill="#397344"/>
+  <path d="M851 288c-8-72 21-111 82-117-6 55-37 98-82 117Z" fill="#5f924d"/>
+  <path d="M852 292c-42-34-88-32-115-2 37 31 79 32 115 2Z" fill="#7ba85a"/>
+  <rect x="0" y="408" width="1200" height="252" fill="#fff"/>
+  <text x="78" y="461" fill="#558064" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">FIND YOUR FAVORITES</text>
+  <text x="78" y="497" fill="#193e2a" font-family="Georgia, serif" font-size="28" font-weight="700">Shop by category</text>
+  <g font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#254c31">
+    <rect x="78" y="526" width="245" height="92" rx="5" fill="#edf3e6"/>
+    <text x="102" y="579">Fruits &amp; Vegetables</text>
+    <rect x="342" y="526" width="245" height="92" rx="5" fill="#f5eee4"/>
+    <text x="366" y="579">Sweets &amp; Pastries</text>
+    <rect x="606" y="526" width="245" height="92" rx="5" fill="#e9f1ea"/>
+    <text x="630" y="579">Herbs &amp; Greens</text>
+    <rect x="870" y="526" width="252" height="92" rx="5" fill="#f5f0e5"/>
+    <text x="894" y="579">Beverages</text>
+  </g>
+</svg>

@@ -103,5 +103,27 @@ describe("App", () => {
     expect(
       screen.getByRole("img", { name: "HER GROWTH DIARY homepage" }),
     ).toHaveAttribute("src", "/her-growth-diary-preview.png");
+    expect(
+      screen.getByRole("img", {
+        name: "Organic Foods storefront with shopping categories",
+      }),
+    ).toHaveAttribute("src", "/organics-preview.svg");
+  });
+
+  it("shows the Organic Foods storefront and backend links in its case study", () => {
+    render(
+      <MemoryRouter initialEntries={["/projects/organics"]}>
+        <App />
+      </MemoryRouter>,
+    );
+    expect(screen.getByRole("heading", { name: "ORGANIC FOODS" })).toBeVisible();
+    expect(screen.getByRole("link", { name: /visit live frontend/i })).toHaveAttribute(
+      "href",
+      "https://organicsapp.netlify.app/",
+    );
+    expect(screen.getByRole("link", { name: /explore backend/i })).toHaveAttribute(
+      "href",
+      "https://organics-store-backend.onrender.com",
+    );
   });
 });

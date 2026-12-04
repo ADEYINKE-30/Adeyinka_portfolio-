@@ -121,13 +121,11 @@ function SectionHeading({
   );
 }
 
-function ProjectCard({ project }: { project: Project }) {
+function ProjectCard({ project, index }: { project: Project; index: number }) {
   return (
     <article className={`project-card ${project.accent}`}>
       <div className="project-card-top">
-        <span className="project-number">
-          {project.slug === "devnotes" ? "01" : "02"}
-        </span>
+        <span className="project-number">{String(index + 1).padStart(2, "0")}</span>
         <span
           className={`status-pill ${project.status === "Live" ? "live" : "progress"}`}
         >
@@ -212,11 +210,11 @@ function HomePage() {
           <SectionHeading
             eyebrow="Selected work"
             title="Projects with purpose."
-            copy="A couple of things I've been building, learning from, and bringing to life."
+            copy="A few things I've been building, learning from, and bringing to life."
           />
           <div className="project-grid">
-            {projects.map((project) => (
-              <ProjectCard key={project.slug} project={project} />
+            {projects.map((project, index) => (
+              <ProjectCard key={project.slug} index={index} project={project} />
             ))}
           </div>
           <div className="center-link">
@@ -398,8 +396,8 @@ function ProjectsPage() {
           </p>
         </div>
         <div className="project-list">
-          {projects.map((project) => (
-            <ProjectCard key={project.slug} project={project} />
+          {projects.map((project, index) => (
+            <ProjectCard key={project.slug} index={index} project={project} />
           ))}
         </div>
       </main>

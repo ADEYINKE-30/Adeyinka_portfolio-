@@ -10,7 +10,7 @@ export type Project = {
   backendUrl?: string;
   image: string;
   imageAlt: string;
-  accent: "rust" | "blue";
+  accent: "rust" | "blue" | "green";
 };
 
 export const projects: Project[] = [
@@ -29,6 +29,22 @@ export const projects: Project[] = [
     image: "/devnotes-preview.png",
     imageAlt: "DEVNOTES learning platform dashboard",
     accent: "rust",
+  },
+  {
+    slug: "organics",
+    name: "ORGANIC FOODS",
+    eyebrow: "Organic food e-commerce storefront",
+    description:
+      "A fresh-food storefront for browsing organic produce, pantry staples, and kitchen inspiration.",
+    details:
+      "Organic Foods brings together a customer-facing storefront and a separately deployed backend. The homepage features category-based shopping, a product catalog, and a kitchen journal, with account, wishlist, and cart entry points.",
+    stack: ["E-commerce", "Product catalog", "Backend API"],
+    status: "Live",
+    frontendUrl: "https://organicsapp.netlify.app/",
+    backendUrl: "https://organics-store-backend.onrender.com",
+    image: "/organics-preview.svg",
+    imageAlt: "Organic Foods storefront with shopping categories",
+    accent: "green",
   },
   {
     slug: "her-growth-diary",

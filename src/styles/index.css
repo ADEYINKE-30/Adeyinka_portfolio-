@@ -421,6 +421,9 @@ h2 {
 .project-card.blue .project-visual {
   background: #dce8ee;
 }
+.project-card.green .project-visual {
+  background: #e3eee5;
+}
 .project-visual img {
   display: block;
   width: 100%;
@@ -742,6 +745,9 @@ h2 {
 }
 .case-hero.blue {
   background: #dce8ee;
+}
+.case-hero.green {
+  background: #e3eee5;
 }
 .case-hero h1 {
   margin-bottom: 12px;
