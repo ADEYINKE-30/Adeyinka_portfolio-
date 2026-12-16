@@ -11,6 +11,9 @@ describe("App", () => {
       </BrowserRouter>,
     );
     expect(screen.getByRole("heading", { name: /full-stack developer/i })).toBeVisible();
+    expect(
+      screen.getByText("Open to software development internship opportunities."),
+    ).toBeVisible();
     expect(screen.getByRole("link", { name: "Projects" })).toHaveAttribute(
       "href",
       "/projects",
