@@ -162,16 +162,16 @@ function HomePage() {
       <main>
         <section className="hero shell">
           <div className="hero-copy">
-            <p className="eyebrow intro-eyebrow">
-              <span className="eyebrow-line" /> Open to frontend internships
-            </p>
             <h1>
-              A full-stack developer with a <em>teacher&apos;s instinct.</em>
+              Developer with a <em>teacher&apos;s instinct.</em>
             </h1>
             <p className="hero-lede">
               I&apos;m Adepoju Adeyinka, a Lagos-based full-stack developer and a
               teacher. I build clear, dependable React and Node.js apps.
               <span className="hero-stack">React · TypeScript · Node.js</span>
+            </p>
+            <p className="availability-line">
+              Open to software development internship opportunities.
             </p>
             <div className="button-row">
               <Link className="button button-primary" to="/projects">
