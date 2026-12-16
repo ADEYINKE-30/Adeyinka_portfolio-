@@ -169,7 +169,7 @@ function HomePage() {
               A full-stack developer with a <em>teacher&apos;s instinct.</em>
             </h1>
             <p className="hero-lede">
-              I&apos;m Adepoju Adeyinka, a Lagos-based full-stack developer and former
+              I&apos;m Adepoju Adeyinka, a Lagos-based full-stack developer and a
               teacher. I build clear, dependable React and Node.js apps.
               <span className="hero-stack">React · TypeScript · Node.js</span>
             </p>
