@@ -200,6 +200,18 @@ h2 {
   font-weight: 700;
   letter-spacing: 0.02em;
 }
+.availability-line {
+  display: inline-block;
+  margin: 18px 0 0;
+  padding: 7px 12px;
+  border: 1px solid var(--color-rule);
+  border-radius: 999px;
+  color: var(--color-ink);
+  background: var(--color-surface);
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.01em;
+}
 .button-row {
   display: flex;
   flex-wrap: wrap;
